@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Charger les données
-file_path = r"C:\Users\syrin\projet pfe\Data\centre_formation_industrie4_5000_jours_dates.csv"
+file_path = r"C:\Users\syrin\projet pfe\Data\dataset_formations_industrie4.csv"
 df = pd.read_csv(file_path)
 
 print("="*60)
